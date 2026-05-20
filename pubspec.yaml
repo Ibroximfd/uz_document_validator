@@ -1,7 +1,7 @@
 name: uz_document_validator
 description: Comprehensive validator and formatter for Uzbekistan documents — PINFL/JSHSHIR, passport, INN/STIR, phone numbers, and license plates.
 version: 0.1.0
-homepage: https://github.com/YOUR_USERNAME/uz_document_validator
+homepage: https://github.com/Ibroximfd/uz_document_validator.git
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
